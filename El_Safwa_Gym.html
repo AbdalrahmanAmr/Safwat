@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>El Safwa Gym</title>
+<meta name="claude:search" content="Five-page website for El Safwa Gym, a fitness club in Fifth Settlement, Cairo. Pages: home, about, classes, pricing and contact. Navy and pink design with membership plans and a class schedule. Also known as a gym or fitness club website.">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+<style>
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  background-color: #f5f6fa;
+  color: #101b3b;
+}
+h2 {
+  font-size: 44px;
+  margin-top: 0;
+}
+h3 {
+  font-size: 26px;
+  margin-top: 0;
+}
+span {
+  color: #ff3d6e;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: #101b3b;
+  padding: 15px;
+}
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 36px;
+  font-weight: bold;
+}
+.links a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  font-size: 18px;
+}
+.links a:hover {
+  background-color: #ff3d6e;
+}
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+.hero {
+  background-color: #101b3b;
+  color: white;
+  padding: 60px;
+}
+.hero h1 {
+  font-size: 76px;
+  font-weight: bold;
+  margin: 0;
+}
+.hero p {
+  color: #c9cfe4;
+  width: 50%;
+}
+.page-title {
+  background-color: #101b3b;
+  color: white;
+  padding: 40px;
+}
+.page-title h1 {
+  font-size: 64px;
+  margin: 0;
+}
+.page-title p {
+  color: #c9cfe4;
+}
+.section {
+  padding: 50px;
+}
+.alt {
+  background-color: white;
+  padding: 50px;
+}
+.btn {
+  display: inline-block;
+  background-color: #ff3d6e;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 4px;
+}
+.btn:hover {
+  background-color: #101b3b;
+}
+.box {
+  border-left: 5px solid #ff3d6e;
+  padding: 15px;
+  margin: 20px;
+}
+.third {
+  width: 22%;
+  float: left;
+  border-left: 5px solid #ff3d6e;
+  padding: 15px;
+  margin: 20px;
+}
+.plan {
+  width: 17%;
+  float: left;
+  background-color: white;
+  border: 2px solid #d9dce8;
+  border-radius: 6px;
+  padding: 15px;
+  margin: 10px;
+  font-size: 16px;
+}
+.plan-best {
+  width: 17%;
+  float: left;
+  background-color: white;
+  border: 2px solid #ff3d6e;
+  border-radius: 6px;
+  padding: 15px;
+  margin: 10px;
+  font-size: 16px;
+}
+.price {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 5px;
+}
+.price span {
+  font-size: 18px;
+  color: #5b6784;
+}
+.clear-fix {
+  clear: both;
+}
+table {
+  width: 100%;
+  background-color: white;
+}
+th {
+  background-color: #101b3b;
+  color: white;
+  padding: 12px;
+}
+td {
+  padding: 10px;
+}
+.col-left {
+  width: 50%;
+  float: left;
+}
+.col-right {
+  width: 40%;
+  float: right;
+}
+input {
+  padding: 8px;
+  border: 2px solid #d9dce8;
+  border-radius: 4px;
+  font-size: 16px;
+}
+select {
+  padding: 8px;
+  border: 2px solid #d9dce8;
+  border-radius: 4px;
+  font-size: 16px;
+}
+textarea {
+  padding: 8px;
+  border: 2px solid #d9dce8;
+  border-radius: 4px;
+  font-size: 16px;
+}
+button {
+  background-color: #ff3d6e;
+  color: white;
+  border: 2px solid #ff3d6e;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 16px;
+}
+.footer {
+  background-color: #101b3b;
+  color: #c9cfe4;
+  text-align: center;
+  padding: 25px;
+}
+
+.view { display: none; }
+.view.on { display: block; }
+@media (max-width: 800px) {
+  nav { flex-wrap: wrap; }
+  .links a { display: inline-block; }
+  .container { width: 90%; }
+  .hero { padding: 30px 15px; }
+  .hero h1 { font-size: 44px; }
+  .hero p { width: auto; }
+  .page-title { padding: 30px 15px; }
+  .page-title h1 { font-size: 44px; }
+  .section { padding: 25px 10px; }
+  .alt { padding: 25px 10px; }
+  .third, .plan, .plan-best, .col-left, .col-right { width: auto; float: none; }
+  table { display: block; overflow-x: auto; }
+}
+
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#home">EL<span>SAFWA</span></a>
+<div class="links">
+<a href="#home" data-v="home">Home</a>
+<a href="#about" data-v="about">About</a>
+<a href="#classes" data-v="classes">Classes</a>
+<a href="#pricing" data-v="pricing">Pricing</a>
+<a href="#contact" data-v="contact">Contact</a>
+</div>
+</nav>
+<div class="view" id="v-home">
+<div class="hero">
+<div class="container">
+<h1>Your heart rate is the only number that <span>lies less.</span></h1>
+<p>El Safwa Gym is a neighborhood gym with coaches who write your plan, show you the form, and track your progress.</p>
+<a class="btn" href="#pricing">See membership plans</a>
+</div>
+</div>
+<div class="section">
+<div class="container">
+<h2>What you get</h2>
+<div class="third">
+<h3>Strength floor</h3>
+<p>Racks, free weights and platforms with enough room to train.</p>
+</div>
+<div class="third">
+<h3>Facilities</h3>
+<p>Sauna, steam and jacuzzi in every membership plan.</p>
+</div>
+<div class="third">
+<h3>Coaches</h3>
+<p>Personal training and MMA sessions with our coaches.</p>
+</div>
+<div class="clear-fix"></div>
+</div>
+</div>
+<div class="alt">
+<div class="container">
+<h2>Open every day</h2>
+<p>Saturday to Friday, from 9 AM to 4 AM. Come in for a free first visit.</p>
+<a class="btn" href="#contact">Book a free visit</a>
+</div>
+</div>
+</div>
+<div class="view" id="v-about">
+<div class="page-title">
+<div class="container">
+<h1>About El Safwa Gym</h1>
+<p>A gym built around one idea: people stick with training when they understand it.</p>
+</div>
+</div>
+<div class="section">
+<div class="container">
+<div class="col-left">
+<h2>Our story</h2>
+<p>El Safwa Gym opened in 2024 with 30 members and one squat rack. Today more than 500 members train here, from first-timers to competitive lifters.</p>
+</div>
+<div class="col-right">
+<h2>How we work</h2>
+<div class="box">
+<h3>Start from your goal</h3>
+<p>Fat loss, strength, mobility or fitness for a sport.</p>
+</div>
+<div class="box">
+<h3>Teach the movement</h3>
+<p>Good form first, heavier weights second.</p>
+</div>
+<div class="box">
+<h3>Measure and adjust</h3>
+<p>We re-test every 4 weeks and change the plan.</p>
+</div>
+</div>
+<div class="clear-fix"></div>
+</div>
+</div>
+<div class="alt">
+<div class="container">
+<h2>Our coaches</h2>
+<div class="third">
+<h3>Youssef Safwat</h3>
+<p>Personal training coach.</p>
+</div>
+<div class="third">
+<h3>Youssef Hawary</h3>
+<p>Personal training coach.</p>
+</div>
+<div class="third">
+<h3>Youssef Abdelrazek</h3>
+<p>Personal training coach.</p>
+</div>
+<div class="clear-fix"></div>
+</div>
+</div>
+</div>
+<div class="view" id="v-classes">
+<div class="page-title">
+<div class="container">
+<h1>Weekly classes</h1>
+<p>Membership plans cover the facilities but not classes. Ask at reception to join a class.</p>
+</div>
+</div>
+<div class="section">
+<div class="container">
+<table border="1">
+<thead>
+<tr><th>Day</th><th>Time</th><th>Class</th><th>Level</th></tr>
+</thead>
+<tbody>
+<tr><td>Saturday</td><td>9:00 AM</td><td>Spin</td><td>All levels</td></tr>
+<tr><td>Saturday</td><td>6:00 PM</td><td>HIIT</td><td>Intermediate</td></tr>
+<tr><td>Sunday</td><td>10:00 AM</td><td>Yoga flow</td><td>Beginner</td></tr>
+<tr><td>Monday</td><td>7:00 PM</td><td>Boxing basics</td><td>Beginner</td></tr>
+<tr><td>Tuesday</td><td>6:30 PM</td><td>Strength circuit</td><td>All levels</td></tr>
+<tr><td>Wednesday</td><td>7:00 PM</td><td>Mobility and stretching</td><td>All levels</td></tr>
+<tr><td>Thursday</td><td>6:00 PM</td><td>Spin</td><td>Intermediate</td></tr>
+</tbody>
+<tfoot>
+<tr><td colspan="4">Classes are open to members who join them at reception.</td></tr>
+</tfoot>
+</table>
+</div>
+</div>
+</div>
+<div class="view" id="v-pricing">
+<div class="page-title">
+<div class="container">
+<h1>Membership plans</h1>
+<p>Choose the length that fits your goal. Prices are in Egyptian pounds (LE).</p>
+</div>
+</div>
+<div class="section">
+<div class="container">
+<div class="plan">
+<h3>1 Month</h3>
+<p class="price">1,400 <span>LE</span></p>
+<ul>
+<li>5 invitations</li>
+<li>1 MMA session (within 1 week)</li>
+<li>1 orientation session on machines</li>
+<li>Sauna, steam, jacuzzi and all facilities (without classes)</li>
+</ul>
+</div>
+<div class="plan">
+<h3>Quarter</h3>
+<p class="price">2,800 <span>LE</span></p>
+<ul>
+<li>10 invitations</li>
+<li>1 physiotherapy oral session</li>
+<li>2 PT sessions (within 1 week)</li>
+<li>2 MMA sessions (within 1 week)</li>
+<li>Freezing up to 2 weeks</li>
+<li>1 body assessment</li>
+<li>Sauna, steam, jacuzzi and all facilities (without classes)</li>
+</ul>
+</div>
+<div class="plan">
+<h3>Semi Annual</h3>
+<p class="price">4,000 <span>LE</span></p>
+<ul>
+<li>18 invitations</li>
+<li>1 physiotherapy oral session</li>
+<li>3 PT sessions (within 1 week)</li>
+<li>2 MMA sessions (within 1 week)</li>
+<li>Freezing up to 5 weeks</li>
+<li>2 body assessments</li>
+<li>Sauna, steam, jacuzzi and all facilities (without classes)</li>
+</ul>
+</div>
+<div class="plan-best">
+<h3>Annual</h3>
+<p class="price">6,000 <span>LE</span></p>
+<ul>
+<li>28 invitations</li>
+<li>1 physiotherapy oral session</li>
+<li>5 PT sessions (within 2 weeks)</li>
+<li>2 MMA sessions (within 1 week)</li>
+<li>Freezing up to 12 weeks</li>
+<li>4 body assessments</li>
+<li>Sauna, steam, jacuzzi and all facilities (without classes)</li>
+</ul>
+</div>
+<div class="clear-fix"></div>
+<p><a class="btn" href="#contact">Join now</a></p>
+</div>
+</div>
+</div>
+<div class="view" id="v-contact">
+<div class="page-title">
+<div class="container">
+<h1>Contact us</h1>
+<p>Send a message and we will reply within one working day.</p>
+</div>
+</div>
+<div class="section">
+<div class="container">
+<div class="col-left">
+<form onsubmit="event.preventDefault();document.getElementById('sent').hidden=false;">
+<label for="name">Full name</label><br />
+<input id="name" type="text" name="name" minlength="3" required placeholder="Your name" />
+<br /><br />
+<label for="email">E-mail</label><br />
+<input id="email" type="email" name="email" required />
+<br /><br />
+<label for="phone">Phone</label><br />
+<input id="phone" type="tel" name="phone" />
+<br /><br />
+<label for="topic">I am interested in</label><br />
+<select name="topic" id="topic">
+<option value="visit">Free first visit</option>
+<option value="plans">Membership plans</option>
+<option value="pt">Personal training</option>
+<option value="other">Other</option>
+</select>
+<br /><br />
+<label for="msg">Message</label><br />
+<textarea name="msg" id="msg" cols="40" rows="5"></textarea>
+<br /><br />
+<button type="submit">Send</button>
+<button type="reset">Reset</button>
+</form>
+<p id="sent" hidden>Message sent. We will contact you soon.</p>
+</div>
+<div class="col-right">
+<h2>Visit us</h2>
+<p>Plaza Mall, Fifth Settlement, Cairo</p>
+<p>Phone: 01008204051</p>
+<p>E-mail: Elsafwa@gmail.com</p>
+<h3>Hours</h3>
+<p>Every day, Saturday to Friday<br />9 AM - 4 AM</p>
+</div>
+<div class="clear-fix"></div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>2026 El Safwa Gym - Plaza Mall, Fifth Settlement, Cairo</p>
+</div>
+<script>
+function route() {
+  var h = (location.hash || "#home").slice(1);
+  if (!document.getElementById("v-" + h)) { h = "home"; }
+  var v = document.querySelectorAll(".view");
+  for (var i = 0; i < v.length; i++) { v[i].classList.toggle("on", v[i].id === "v-" + h); }
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
